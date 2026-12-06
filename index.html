@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sudoku</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23fbf8f2'/%3E%3Cpath d='M1 1h14v14H1z M1 6h14 M1 11h14 M6 1v14 M11 1v14' fill='none' stroke='%231f1a14' stroke-width='1.2'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="sheet">
+      <header>
+        <h1>Sudoku</h1>
+        <p id="meta" class="meta">Loading puzzles…</p>
+      </header>
+
+      <div id="grid" class="board" role="grid" aria-label="Sudoku board"></div>
+
+      <div class="pad" id="pad" role="group" aria-label="Numbers">
+        <button type="button" data-number="1">1</button>
+        <button type="button" data-number="2">2</button>
+        <button type="button" data-number="3">3</button>
+        <button type="button" data-number="4">4</button>
+        <button type="button" data-number="5">5</button>
+        <button type="button" data-number="6">6</button>
+        <button type="button" data-number="7">7</button>
+        <button type="button" data-number="8">8</button>
+        <button type="button" data-number="9">9</button>
+        <button type="button" id="clear">Clear</button>
+      </div>
+
+      <div class="actions" role="group" aria-label="Game controls">
+        <button type="button" id="hint">Hint</button>
+        <button type="button" id="again">Start this game again</button>
+        <button type="button" id="new-game">Start new game</button>
+      </div>
+
+      <p id="message" class="message" role="status" aria-live="polite"></p>
+      <p class="help">
+        Select a square and enter 1–9. Clear or Backspace erases it. A number is
+        incorrect when that row, column, or 3×3 square already contains it.
+      </p>
+    </main>
+    <noscript>This game needs JavaScript.</noscript>
+    <script src="checks.js"></script>
+    <script src="game.js"></script>
+  </body>
+</html>
